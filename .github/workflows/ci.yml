@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: install ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: Homebrew/actions/setup-homebrew@master
+      - name: Add tap
+        run: brew tap eschatialabs/tap "$GITHUB_WORKSPACE"
+      - name: Install
+        run: brew install eschatialabs/tap/localdive
+      - name: Test
+        run: brew test eschatialabs/tap/localdive
+      - name: Check version
+        run: localdive --version
