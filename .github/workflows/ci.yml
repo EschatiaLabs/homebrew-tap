@@ -19,8 +19,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2
-      - name: Add tap
-        run: brew tap eschatialabs/tap "$GITHUB_WORKSPACE"
       - name: Install
         run: brew install eschatialabs/tap/localdive
       - name: Test
