@@ -1,5 +1,5 @@
 class Localdive < Formula
-  desc "Local voice and computer-use assistant"
+  desc "#1 fully local, free and open source alternative to OpenAI Skydive"
   homepage "https://localdive.mertkayacs.com"
   url "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.4/localdive-0.2.4-py3-none-any.whl"
   version "0.2.4"
