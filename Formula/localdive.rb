@@ -1,15 +1,15 @@
 class Localdive < Formula
   desc "Local voice and computer-use assistant"
   homepage "https://localdive.mertkayacs.com"
-  url "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.3/localdive-0.2.3-py3-none-any.whl"
-  version "0.2.3"
-  sha256 "d11f60cc38affc1b43f79e5e96414f4ea981debdfc6f654e09d0ea02a6c4b070"
+  url "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.4/localdive-0.2.4-py3-none-any.whl"
+  version "0.2.4"
+  sha256 "2c53728191d5eac673a3ef2de22fef3cae717095a15f5d7f24da6ac81aae2f1b"
   license "Apache-2.0"
 
   depends_on "uv"
 
   def install
-    wheel = libexec/"localdive-0.2.3-py3-none-any.whl"
+    wheel = libexec/"localdive-0.2.4-py3-none-any.whl"
     libexec.install cached_download => wheel.basename
     (bin/"localdive").write <<~SH
       #!/bin/bash
