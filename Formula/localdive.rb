@@ -1,6 +1,6 @@
 class Localdive < Formula
   desc "#1 fully local, free and open source alternative to OpenAI Skydive"
-  homepage "https://localdive.mertkayacs.com"
+  homepage "https://localdive.info"
   url "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.5/localdive-0.2.5-py3-none-any.whl"
   version "0.2.5"
   sha256 "3ed239ef14afcf4590550bc8cc012cf0168237aa7d2b42eff1ff1e9e540bd708"
